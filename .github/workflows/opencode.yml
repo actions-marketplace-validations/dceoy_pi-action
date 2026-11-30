@@ -29,7 +29,7 @@ jobs:
       issues: write
       id-token: write
       actions: read
-    uses: dceoy/opencode-action/.github/workflows/opencode-review.yml@c9f89e8a02bc7eb64d52808ff8f1603f0a0713e3  # v1.0.0
+    uses: dceoy/opencode-action/.github/workflows/opencode-review.yml@cda16d479232f0998a3046425dc43747f1c4c66e  # v1.1.0
     with:
       model: opencode/mimo-v2.6-flash-free
     secrets:
